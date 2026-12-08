@@ -1,6 +1,7 @@
 google.com, pub-1227254644213262, DIRECT, f08c47fec0942fa0
 
 bigo.sg,skxx29fuez,DIRECT
+multibrain.tech,20888,RESELLER
 
 bigo.sg,jo2hcdfi74,DIRECT
 adingenious.com, 70392, RESELLER
