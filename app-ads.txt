@@ -2,6 +2,7 @@ google.com, pub-1227254644213262, DIRECT, f08c47fec0942fa0
 
 bigo.sg,skxx29fuez,DIRECT
 multibrain.tech,20888,RESELLER
+vungle.com, 69d665e17dbb2c94758d9c91, DIRECT, c107d686becd2d77
 
 bigo.sg,jo2hcdfi74,DIRECT
 adingenious.com, 70392, RESELLER
